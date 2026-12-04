@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+instance/
+demo/dist/
+.git/
+*service-account*.json
+.env
