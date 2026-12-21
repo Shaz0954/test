@@ -1,0 +1,23 @@
+{%- comment -%} Replaces gam-product-cta. Rendered by the gam_book block, placed directly under the product title. {%- endcomment -%}
+{%- liquid
+  assign is_wheel = false
+  for c in product.collections
+    if c.handle == 'custom-steering-wheels'
+      assign is_wheel = true
+    endif
+  endfor
+-%}
+<div class="gam-lead" {{ block.shopify_attributes }}>
+  {%- if is_wheel -%}
+    <p class="gam-lead__price"><small>{{ block.settings.from_label }}</small> {{ product.price_min | money }}</p>
+    <p class="gam-lead__meta">{{ block.settings.wheel_text }}</p>
+  {%- endif -%}
+  <p class="gam-lead__trust"><b aria-hidden="true">★★★★★</b> {{ block.settings.trust }}</p>
+  <div class="gam-lead__btns">
+    <a class="gam-btn gam-btn--primary" href="{{ block.settings.book_link }}?service={{ product.title | url_encode }}">{{ block.settings.book_label }}</a>
+    <a class="gam-btn gam-btn--wa" href="{{ block.settings.whatsapp }}">{{ block.settings.whatsapp_label }}</a>
+    {%- if is_wheel -%}
+      <button type="button" class="gam-lead__spec" data-gam-spec aria-expanded="false" data-open="{{ block.settings.spec_open | escape }}" data-close="{{ block.settings.spec_close | escape }}">{{ block.settings.spec_open }}</button>
+    {%- endif -%}
+  </div>
+</div>

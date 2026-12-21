@@ -1,0 +1,39 @@
+/* German Auto Mods conversion pass. Loads after gam.css. */
+.gam-lead{margin:0 0 1.6rem;color:#fff}
+.gam-lead__trust{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;font-size:1.3rem;line-height:1.3;margin:0 0 .8rem;color:rgba(255,255,255,.85)}
+.gam-lead__trust b{color:#f2b90f;letter-spacing:.1em}
+.gam-lead__price{font-size:2.8rem;line-height:1.1;font-weight:600;margin:0 0 .4rem;color:#fff}
+.gam-lead__price small{font-size:1.4rem;font-weight:400;opacity:.8}
+.gam-lead__meta{font-size:1.4rem;line-height:1.4;margin:0 0 1.4rem;color:rgba(255,255,255,.8)}
+.gam-lead__btns{display:grid;gap:1rem}
+.gam-lead__btns .gam-btn{width:100%}
+.gam-lead__spec{appearance:none;background:none;border:0;color:#fff;font:inherit;font-size:1.5rem;text-decoration:underline;text-underline-offset:.35rem;min-height:4.4rem;cursor:pointer;width:100%}
+.gam-lead__spec:focus-visible{outline:3px solid #f2b90f;outline-offset:2px}
+/* wheel builder stays in the page (and keeps working) but opens on request */
+.gam-spec-closed product-form{display:none!important}
+.card-information .gam-from{font-size:1.6rem;font-weight:600;margin:.6rem 0 0;color:#fff}
+.price__container.rfq-hidden + .price__badge-sold-out{display:none}
+@media (max-width:749px){
+  .product__title h1{font-size:2.5rem;line-height:1.15;margin:0}
+  .product__title{margin:0 0 .8rem!important}
+  .product__media-list .product__media.media{padding-top:68%!important}
+  .product__media-list .product__media img{object-fit:contain}
+  .product.grid{row-gap:0}
+  .product__media-wrapper{margin-top:-2rem}
+  .product__media-wrapper .slider-buttons{margin-top:-.6rem;height:3.4rem}
+  .product__info-wrapper{padding-top:0!important}
+  .gam-hero{min-height:calc(100svh - 14rem - 5.5rem)!important}
+  .gam-hero__inner{padding-top:4rem!important;padding-bottom:2rem!important}
+  .gam-hero__sub{font-size:1.5rem;margin-bottom:1.6rem}
+  .gam-hero__cta{flex-wrap:nowrap;gap:.8rem}
+  .gam-hero__cta .gam-btn{flex:1 1 0;padding:0 1rem;font-size:1.35rem;min-height:4.8rem;white-space:nowrap}
+  .gam-proof{margin-top:1.6rem;padding-top:1.2rem;gap:.6rem 1.4rem;font-size:1.25rem}
+  .gam-bar{grid-template-columns:1.1fr .8fr 1.25fr}
+  .gam-bar a{font-size:1.3rem;gap:.5rem}
+  .gam-book--page.gam-sec{padding-top:2rem}
+  .gam-book--page .gam-book__grid{gap:1.6rem}
+  .gam-book--page .gam-book__grid>div{display:contents}
+  .gam-book--page .gam-h2{order:-2;margin:0}
+  .gam-book--page .gam-form{order:-1}
+  .gam-book--page .gam-book__points{margin:0}
+}
