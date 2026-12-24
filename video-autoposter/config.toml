@@ -1,0 +1,24 @@
+[brand]
+name = "German Auto Mods"
+about = "Custom steering wheels and interior upgrades for German cars."
+voice = "Confident, enthusiast-to-enthusiast, British spelling. Short sentences. No corporate filler."
+call_to_action = "DM us"
+# Fixed text put at the very start of every caption. Leave empty for none.
+caption_prefix = ""
+
+[hook]
+start = 0.25      # seconds before it pops in
+duration = 4.0    # seconds on screen (3 to 5)
+center_y = 380    # vertical centre on a 1080x1920 frame
+font = ""         # path to a .ttf/.otf; empty = Arial Black
+click = true      # click sound as the hook pops in
+
+[posting]
+# The profile name you create in Upload-Post and connect your accounts to.
+profile = "german-auto-mods"
+platforms = ["tiktok", "instagram", "youtube"]
+# Each version takes the next free slot (this computer's local time), so the
+# five near-identical videos never land on one account at the same moment.
+slots = ["18:30"]
+youtube_category = "2"            # 2 = Autos & Vehicles
+tiktok_promotes_own_brand = true  # TikTok's "Your brand" disclosure
